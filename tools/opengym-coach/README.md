@@ -18,7 +18,7 @@ node tools/opengym-coach/opengym.mjs help
 
 Token Bearer en el formato de sesión de la API (`uid:expMs:sv.HMAC`). Se busca, en este orden:
 `--token-file FILE` → `OPENGYM_TOKEN` → `~/.config/opengym-coach/token`. La URL es
-`--url` → `OPENGYM_URL` → `https://gym.iruxu.cloud`.
+`--url` → `OPENGYM_URL` → `https://gym.iruxu.dev`.
 
 Emitir un token (administrador, en la máquina que tiene `DATA_DIR`; solo lee `secret` y `db.json`):
 

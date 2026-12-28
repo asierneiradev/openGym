@@ -17,7 +17,7 @@ export class CliError extends Error {
   }
 }
 
-export const DEFAULT_URL = 'https://gym.iruxu.cloud'
+export const DEFAULT_URL = 'https://gym.iruxu.dev'
 export const DEFAULT_TOKEN_FILE = path.join(os.homedir(), '.config', 'opengym-coach', 'token')
 
 /** Token lookup, first hit wins: --token-file, OPENGYM_TOKEN, ~/.config/opengym-coach/token. */
